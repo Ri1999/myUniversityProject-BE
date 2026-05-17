@@ -16,7 +16,11 @@ const app = express();
 // MIDDLEWARE
 app.use(express.json());
 
-app.use(cors());
+// app.use(cors());
+// do replace
+app.use(cors({
+  origin: "http://localhost:5173"
+}));
 
 app.use(morgan("dev"));
 
